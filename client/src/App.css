@@ -1,0 +1,6 @@
+.activeLink:active{
+    background-color: #6d2e46;
+}
+.activeLink:hover{
+    cursor:pointer;
+}

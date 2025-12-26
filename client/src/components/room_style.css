@@ -1,0 +1,23 @@
+
+
+
+
+.formContainer form *{
+    display: block;
+    margin: auto;
+    width: 80%;
+    height: 100%;
+}
+.formContainer form> *+*{
+    margin-top: 2rem;
+}
+.formContainer form input{
+    height: 2.5rem;
+    border: none;
+    outline: none;
+    border-radius: 2rem;
+    padding-left: 1rem;
+}
+.chatOwner:hover{
+    background-color: #fdf0d5;
+}
