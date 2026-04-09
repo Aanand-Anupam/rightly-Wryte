@@ -26,6 +26,8 @@ app.use(
   }),
 );
 
+const PORT = process.env.PORT | 8001;
+
 //Will come later
 
 const server = createServer(app);
@@ -59,8 +61,8 @@ const db_name = process.env.DB_NAME;
 dbConnection(db_uri, db_name).then(() => {
   try {
     console.log("DB connected Successfully!");
-    server.listen(8001, (req, res) => {
-      console.log("Server is listening on port ", 8001);
+    server.listen(PORT, (req, res) => {
+      console.log("Server is listening on port ", PORT);
     });
   } catch (error) {
     return new ApiError(400, error.message);
