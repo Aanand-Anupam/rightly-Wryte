@@ -9,7 +9,7 @@ export default function Login() {
   const navigate = useNavigate();
   async function handleSubmit(e) {
     e.preventDefault();
-    console.log(import.meta.env.VITE_BASE_URL);
+    // console.log(import.meta.env.VITE_BASE_URL);
     const response = await api.post("/login", { ...data });
 
     if (response.data.success) {
